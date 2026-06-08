@@ -1,0 +1,99 @@
+
+body{
+	margin:0;
+	font-family:Arial,sans-serif;
+	background:#111;
+	color:rgb(255, 0, 0);
+}
+
+.login-box{
+	width:300px;
+	margin:150px auto;
+	background:#ffffff;
+	padding:30px;
+	border-radius:10px;
+	text-align:center;
+}
+
+input{
+	width:100%;
+	padding:10px;
+	margin:10px 0;
+	border:none;
+	border-radius:5px;
+}
+
+button{
+	width:100%;
+	padding:10px;
+	background:#FFD700;
+	border:none;
+	border-radius:5px;
+	font-weight:bold;
+	cursor:pointer;
+}
+.sidebar{
+    width:220px;
+    height:100vh;
+    background:#1a1a1a;
+    position:fixed;
+    left:0;
+    top:0;
+    padding-top:20px;
+}
+
+.sidebar h2{
+    text-align:center;
+    color:#FFD700;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:15px;
+}
+
+.sidebar a:hover{
+    background:#FFD700;
+    color:black;
+}
+
+.content{
+    margin-left:240px;
+    padding:20px;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#222;
+    width:220px;
+    padding:20px;
+    border-radius:10px;
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#222;
+    margin-top:20px;
+}
+
+th{
+    background:#FFD700;
+    color:black;
+    padding:12px;
+}
+
+td{
+    padding:12px;
+    border-bottom:1px solid #444;
+}
+
+tr:hover{
+    background:#333;
+}
